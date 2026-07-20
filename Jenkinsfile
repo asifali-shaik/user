@@ -1,4 +1,4 @@
-@library('jenkins-pipeline') _ 
+ 
 
 // Fix: Added '=' and changed internal assignments to ':'
 def configMap = [
